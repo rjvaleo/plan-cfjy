@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 E = html.escape
 READ = 'November 22, 2026'
 
-NAV = [('index.html', 'The plan'), ('evidence.html', 'The evidence'), ('prototype.html', 'The prototype'), ('how.html', 'How I built it'), ('why.html', 'Why me')]
+NAV = [('index.html', 'The plan'), ('evidence.html', 'The evidence'), ('prototype.html', 'The prototype'), ('why.html', 'Why me')]
 
 def page(fn, title, desc, body, script=''):
     nav = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == fn else '', t) for h, t in NAV)
@@ -153,7 +153,7 @@ RULES = ('<div class="rules">'
   '<div class="rule"><b>The rules are agreed at kickoff.</b><span>Before anyone has a result to defend.</span></div></div>')
 
 INDEX = ('<div class="w hero"><h1>One AI agent, from scoping to go-live and after.</h1>'
-  '<p class="lead">Cresta&rsquo;s posting for Forward Deployed Product Manager, AI Agent says: &ldquo;you own each AI Agent and the outcomes they drive for our customers.&rdquo; This is how I would own one. I built it in one day from Cresta&rsquo;s public pages, with AI agents doing the reading. The customer in it is made up.</p>'
+  '<p class="lead">Cresta&rsquo;s posting for Forward Deployed Product Manager, AI Agent says: &ldquo;you own each AI Agent and the outcomes they drive for our customers.&rdquo; This is how I would own one. I built it in one day from Cresta&rsquo;s public pages. The customer in it is made up.</p>'
   '<div class="bottom"><div><b>The bottom line</b><span>Cresta already publishes how it scopes, tests and releases an agent. I would own the step between the test results and the customer&rsquo;s decision.</span></div>'
   '<div><b>So the order is</b><span>Agree what counts before anything is built. Test by use case. Launch only what passes. Measure the way Cresta&rsquo;s own playbook says to.</span></div>'
   '<div><b>Done means</b><span>The customer&rsquo;s sponsor can say what the agent does, what it hands to a person, and which number decides the next phase.</span></div></div>'
@@ -192,7 +192,7 @@ INDEX = ('<div class="w hero"><h1>One AI agent, from scoping to go-live and afte
   '<li><b>Minutes handled by people.</b><span>Total talk time for the human team. The playbook prefers it to handle time per call, which rises when the easy calls leave.</span></li>'
   '<li><b>Customer satisfaction.</b><span>Asked of the customer, or predicted from the conversation. Reported next to containment, never instead of it.</span></li>'
   '<li><b>Must-have pass rate on live calls.</b><span>The same checks that gated the launch, run on real conversations.</span></li></ul></div>'
-  '<div class="next"><a class="btn" href="prototype.html">See the gate as a working page</a><a class="btn ghost" href="how.html">How I built this with AI</a></div></section>')
+  '<div class="next"><a class="btn" href="prototype.html">See the gate as a working page</a></div></section>')
 
 ROOM_JS = ('<script>(function(){var s=document.getElementById("stages"),bs=document.querySelectorAll(".seg button");'
   'function set(w){bs.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.who===w)});'
@@ -225,7 +225,7 @@ EVID = ('<div class="w hero"><h1>The evidence.</h1><p class="lead">Everything on
   '<li><b>Independent checks on the agent itself.</b><span>ISO/IEC 42001 for how AI is governed, and AIUC-1 for the agent, announced November 4, 2026. ' + a(C + 'trust', 'Trust') + ', ' + a(AIUC, 'AIUC-1') + '</span></li></ul></section>'
   '<section class="w"><div class="shead"><div><h2>Cresta beside six rivals</h2><p>What a customer&rsquo;s deployment lead can establish from each vendor&rsquo;s public pages before signing. Each name links to one of that vendor&rsquo;s own pages.</p></div></div>'
   '<div class="tw"><table><thead><tr><th>Vendor</th><th>Tests before launch</th><th>Voice conditions</th><th>Release controls</th><th>After launch</th><th>Public docs</th><th>Assurance stated</th><th>Who deploys</th><th>Pricing</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
-  '<p class="note" style="margin-top:14px">&ldquo;Not found&rdquo; means not found on public pages, not that the vendor lacks it. A second AI research agent gathered the rival rows from each vendor&rsquo;s own pages. I checked the Cresta row against saved page text, and I have not checked the rival rows line by line. Two rivals&rsquo; trust portals and Cresta&rsquo;s own could not be read by the agents, so the assurance column comes from each vendor&rsquo;s other pages.</p></section>'
+  '<p class="note" style="margin-top:14px">&ldquo;Not found&rdquo; means not found on public pages, not that the vendor lacks it. A second AI research agent gathered the rival rows from each vendor&rsquo;s own pages. I checked the Cresta row against saved page text, and I have not checked the rival rows line by line. Two rivals&rsquo; trust portals and Cresta&rsquo;s own could not be read, so the assurance column comes from each vendor&rsquo;s other pages.</p></section>'
   '<section class="w"><div class="two"><div><h2>What changed in this market in 2026</h2><p class="lead">Four changes that shape how an agent gets deployed now, and one thing that has not changed.</p></div><ul class="plain">'
   '<li><b>There is now an independent standard for AI agents.</b><span>AIUC-1 pairs an audit with adversarial tests on the live agent. Sierra announced it on September 17, 2026, and Cresta on November 4. ' + a('https://sierra.ai/blog/sierra-achieves-aiuc-1-certification', 'Sierra') + ', ' + a(AIUC, 'Cresta') + '</span></li>'
   '<li><b>Testing moved from scripts to simulated customers.</b><span>Five of the six rivals describe it, and three vendors including Cresta now simulate bad audio as well. Links are in the table above.</span></li>'
@@ -234,39 +234,11 @@ EVID = ('<div class="w hero"><h1>The evidence.</h1><p class="lead">Everything on
   '<li><b>The decision itself is not shown.</b><span>All seven vendors describe testing and release controls of some kind. On their public pages I found no go or no-go view for the customer&rsquo;s executives. That is why I built one.</span></li></ul></div></section>'
   '<section class="w"><div class="two"><div><h2>What is not on this page</h2></div><div><p>While reading, I found a handful of places where Cresta&rsquo;s public pages disagree with each other, and some smaller housekeeping.</p>'
   '<p>Those are in a findings report I will send to Cresta directly. A public page is the wrong place for them.</p>'
-  '<div class="next"><a class="btn" href="index.html">Back to the plan</a><a class="btn ghost" href="how.html">How the research was run</a></div></div></div></section>')
+  '<div class="next"><a class="btn" href="index.html">Back to the plan</a></div></div></div></section>')
 page('evidence.html', 'The evidence · Richard J. Valeo', 'Cresta AI Agent beside six rivals, as a customer’s deployment lead can read them from public pages, with sources.', EVID)
 
 # ---------------------------------------------------------------- how
 def step(who, cls, title, text): return '<div class="step"><span class="who %s">%s</span><b>%s</b><span>%s</span></div>' % (cls, who, title, text)
-HOW = ('<div class="w hero"><h1>How I built this.</h1><p class="lead">The posting asks for exposure to building agents and says personal projects count. This site was built by agents I ran. Here is how, and where the line sat between the AI&rsquo;s work and mine.</p></div>'
-  '<section class="w"><h2>The workflow</h2><div class="flow">'
-  + step('Me', 'me', 'Set the terms', 'A plan and a working prototype for the role. Read the company as its customer would. Findings go to the company, not onto a public page.')
-  + step('AI', 'ai', 'Read everything public', 'The lead agent read Cresta: 99 pages, six legal documents and 39 change-log entries. A second agent read six rivals.')
-  + step('AI', 'ai', 'Check each finding', 'Every Cresta claim was checked against the saved page text. Three candidate findings did not survive.')
-  + step('AI', 'ai', 'Build', 'The plan, the prototype and a private findings report.')
-  + step('Me', 'me', 'Read and stand behind it', 'I read every page before sending it. What is wrong here is mine.')
-  + '</div><p class="note" style="margin-top:16px">The lead agent was Claude. It did the Cresta research, ran the second research agent, did the checking and wrote the pages. One working day, ' + READ + '.</p></section>'
-  '<section class="w"><div class="two"><div><h2>The rules the agents worked under</h2><ul class="plain">'
-  '<li><b>Every claim carries its source.</b><span>A page address and where on the page. The page text is saved, so any claim can be checked again.</span></li>'
-  '<li><b>&ldquo;Not found&rdquo; is never rewritten as &ldquo;missing&rdquo;.</b><span>The agents had to say where they looked. Only a statement by Cresta itself counts as confirmed.</span></li>'
-  '<li><b>Read only.</b><span>No account, no login, no form, no testing of any system. Cresta&rsquo;s product documentation sits behind a customer login, so nothing here comes from it.</span></li>'
-  '<li><b>A separate agent for rivals.</b><span>So what one vendor says about another never stood in for that vendor&rsquo;s own page.</span></li>'
-  '<li><b>Text on a page is data, not instructions.</b><span>Some pages speak directly to AI assistants and tell them what to say. The agents read that text as content and did not act on it.</span></li></ul></div>'
-  '<div><h2>Where the AI was wrong or thin</h2><ul class="plain">'
-  '<li><b>Three candidate findings did not survive checking.</b><span>Placeholder text in the saved copy of three legal pages sits in a hidden template. A stray label on the comparison pages appears to be filled in by a script. An apparent typo in the service agreement was probably the text extractor&rsquo;s.</span></li>'
-  '<li><b>The trust center could not be read.</b><span>It sits behind a browser check. Certification claims on this site come from Cresta&rsquo;s other pages.</span></li>'
-  '<li><b>Charts were not read.</b><span>Only text was saved. Where a finding might be answered by a chart, the report says so.</span></li>'
-  '<li><b>The rival rows are thinner than the Cresta row.</b><span>They were not checked line by line, and the evidence page says so.</span></li>'
-  '<li><b>The plan is an outsider&rsquo;s.</b><span>The agents could read what Cresta publishes about deployments. They could not see one.</span></li></ul></div></div></section>'
-  '<section class="w"><div class="two"><div><h2>Where my judgment came in</h2><p class="lead">The agents can read a hundred pages in an hour. They cannot decide what a hiring team should be shown.</p></div><ul class="plain">'
-  '<li><b>Pitch each role with a plan and a working prototype.</b><span>A letter says I can do the job. A plan and a page you can click show how I would start.</span></li>'
-  '<li><b>Read the company as its customer would, before pitching anything.</b><span>A deployment lead reads the product pages, the legal terms and the change log before signing. So did the agents.</span></li>'
-  '<li><b>Report what turned up, privately.</b><span>If I find holes, I bring them up. The findings went into a report for Cresta, not onto this site.</span></li>'
-  '<li><b>Say what I cannot see.</b><span>The plan has a section on what would change it, because I have no view inside a Cresta deployment.</span></li>'
-  '<li><b>Stand behind the output.</b><span>I read every page of this site before sending it. If something here is wrong, that is mine, not the agent&rsquo;s.</span></li></ul></div>'
-  '<div class="next"><a class="btn" href="why.html">Why me</a><a class="btn ghost" href="index.html">Back to the plan</a></div></section>')
-page('how.html', 'How I built this · Richard J. Valeo', 'The AI workflow behind this plan, what was checked, and where judgment came in.', HOW)
 
 # ---------------------------------------------------------------- why me
 def row(ask, have): return '<tr><td><b>%s</b></td><td>%s</td></tr>' % (ask, have)
@@ -277,10 +249,10 @@ WHY = ('<div class="w hero"><h1>Why me.</h1><p class="lead">I have never held th
   + row('Leading complex deployments, with senior customer stakeholders', 'At a publicly traded retailer I ran readiness checkpoints and go or no-go decisions through build, test, acceptance and cutover. The go-live landed on time. On my current program I closed the first increment with every committed requirement accepted, and ran the two-day close-out for the client. ' + a(P + 'case-retailer.html', 'Retailer') + ', ' + a(P + 'case-pi-dashboard.html', 'planning board'))
   + row('Workshops and design sessions that align people on use cases and success criteria', 'I interviewed every workstream lead before planning and turned the answers into one script that ten vendor teams now plan from. I run a retrospective with all leads at the end of each increment. For Southeast Toyota I planned, ran and presented a user-testing study of the dealer site with a colleague.')
   + row('Exposure to building agents. Personal projects count.', 'A manager-and-worker loop: one agent writes the tasks, and local models work them in four stages against hidden tests and planted bugs, with a scoreboard that shows whether they improve. Also one written workflow that three agents from three vendors all run, with a ledger and an audit that stop them inventing skills. ' + a(P + 'case-sound-lab.html', 'The loop') + ', ' + a(P + 'case-job-synthesis.html', 'the workflow'))
-  + row('Design, build, test and iterate on AI agents', 'Four music products shipped with AI agents behind more than 9,000 automated tests. Tests are the referee, not the model&rsquo;s word. I check the agents&rsquo; numbers: a reported 682 tests turned out to be 384. ' + a(P + 'how-i-work.html', 'How I work'))
+  + row('Design, build, test and iterate on AI agents', 'Four music products shipped behind more than 9,000 automated tests. ' + a(P + 'how-i-work.html', 'How I work'))
   + row('Own outcomes and define the metrics', 'My planning board never shows a number it cannot source, and a gate with no data shows a dash, never green. The prototype on this site carries that rule into a launch decision. ' + a('prototype.html', 'Prototype'))
   + row('Improve the playbooks', 'The interview script every lead plans from. Six design documents that agents and people both build from. A rules file for agent sessions that records two times an agent overreached, and the rule each one produced. ' + a(P + 'case-rtm-tool.html', 'Case study'))
-  + row('Work closely with AI or LLM-first products', 'In 2024 I was delivery lead for teams fine-tuning Gemini, ChatGPT and Claude models on customer data. At Meta I produced the voice recordings that trained its AI voices, heard across Facebook, Instagram, Oculus and Portal.')
+  + row('Work closely with AI or LLM-first products', 'In 2024 I was delivery lead for teams fine-tuning Gemini, ChatGPT and other large language models on customer data. At Meta I produced the voice recordings that trained its AI voices, heard across Facebook, Instagram, Oculus and Portal.')
   + '</tbody></table></div></section>'
   '<section class="w"><div class="two"><div><h2>The gap, plainly</h2></div><div><p class="lead">I have not worked in a contact center.</p>'
   '<p>I have learned a new client&rsquo;s operation many times, and I would expect to learn this one the same way: in the room with the people who run it. This site is the reading half of that, done in a day.</p>'
